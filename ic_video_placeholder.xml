@@ -1,0 +1,26 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    
+    <!-- Background -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M0,0h200v200h-200z"/>
+    
+    <!-- Play button triangle -->
+    <path
+        android:fillColor="#757575"
+        android:pathData="M75,60 L75,140 L140,100 Z"/>
+    
+    <!-- Film strip top -->
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M20,40 h160 v10 h-160 z"/>
+    
+    <!-- Film strip bottom -->
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M20,150 h160 v10 h-160 z"/>
+</vector>
